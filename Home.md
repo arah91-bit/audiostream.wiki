@@ -1,4 +1,6 @@
-Welcome to the AudioStream wiki. Start with the Docker quick start to connect Audiobookshelf and Spokarr and play your first audiobook. The guide uses the published AudioStream Web v0.1.1 image.
+**Here to listen?** Open your server owner’s listener link and follow [Find and play your first audiobook](https://github.com/arah91-bit/audiostream/wiki/Find-and-play-your-first-audiobook). The guide covers edition selection, Saved, on-demand imports, and what to check if Browse looks empty.
+
+**Hosting for the first time?** Start with the Docker quick start for the published v0.1.1 web release.
 
 - [Docker quick start](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start)
 - [Docker networking and HTTPS](https://github.com/arah91-bit/audiostream/wiki/Docker-Networking-and-HTTPS)

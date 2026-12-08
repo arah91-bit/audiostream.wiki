@@ -1,5 +1,7 @@
 # Listen, request books, and download for offline use
 
+[Find and play your first audiobook](https://github.com/arah91-bit/audiostream/wiki/Find-and-play-your-first-audiobook)
+
 Open the owner's listener link and sign in with your Audiobookshelf account.
 
 - **Home** shows books in progress and discovery rows. Open a book to see its details.

@@ -1,4 +1,5 @@
 - [Home](https://github.com/arah91-bit/audiostream/wiki)
+- [Find and play your first audiobook](https://github.com/arah91-bit/audiostream/wiki/Find-and-play-your-first-audiobook)
 - [Docker quick start](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start)
 - [Docker networking and HTTPS](https://github.com/arah91-bit/audiostream/wiki/Docker-Networking-and-HTTPS)
 - [Listening and offline downloads](https://github.com/arah91-bit/audiostream/wiki/Listening-and-Offline-Downloads)
