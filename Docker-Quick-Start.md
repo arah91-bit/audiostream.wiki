@@ -23,6 +23,8 @@ You can do the entire first-time setup in Docker Desktop and your browser. Start
 
 6. Click **Overview**. When **Setup ready** appears, click **Continue to player**. Sign in with your usual Audiobookshelf username and password. Click **Browse**, find the title you wrote down, open it and click **Play**. Listen for a few seconds and check that the timer moves.
 
+   ![Overview with Setup ready and the Continue to player button](https://raw.githubusercontent.com/arah91-bit/audiostream/v0.3.1/docs/self-hosting/images/11-overview.png)
+
    ![Now Playing with a test book open](https://raw.githubusercontent.com/arah91-bit/audiostream/v0.3.1/docs/self-hosting/images/12-playing.png)
 
 7. To listen on another device, open the saved listener address there or scan the pairing code under **Library & pairing**. Sign in with that listener’s Audiobookshelf account.
