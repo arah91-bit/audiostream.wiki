@@ -1,6 +1,6 @@
 **Here to listen?** Open your server owner’s listener link and follow [Find and play your first audiobook](https://github.com/arah91-bit/audiostream/wiki/Find-and-play-your-first-audiobook). The guide covers edition selection, Saved, on-demand imports, and what to check if Browse looks empty.
 
-**Hosting for the first time?** Start with the Docker quick start for the published v0.2.0 web release.
+**Hosting for the first time?** Follow the illustrated Docker quick start for either point-and-click setup or setup with an AI assistant.
 
 - [Docker quick start](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start)
 - [Docker networking and HTTPS](https://github.com/arah91-bit/audiostream/wiki/Docker-Networking-and-HTTPS)
