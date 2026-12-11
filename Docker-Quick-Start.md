@@ -37,7 +37,7 @@ If you are preparing Docker in its graphical interface, use your file manager to
 
 ## Connect optional local speech and Ollama
 
-If you see **Passage sync** in the owner dashboard, you can set up local services for a future reader handoff. Both connections are optional. [Connect local speech recognition and Ollama](https://github.com/arah91-bit/audiostream/wiki/Connect-local-speech-and-Ollama).
+If you see **Passage sync** in the owner dashboard, you can set up local services for closer passage matching between listening and reading. Both connections are optional. [Connect local speech recognition and Ollama](https://github.com/arah91-bit/audiostream/wiki/Connect-local-speech-and-Ollama).
 
 ## Set up with an AI assistant using text instead
 
