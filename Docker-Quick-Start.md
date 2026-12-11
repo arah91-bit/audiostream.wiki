@@ -35,6 +35,10 @@ Open **/setup → Sources**. **Open Library works automatically** for book infor
 
 If you are preparing Docker in its graphical interface, use your file manager to create a work folder and an import destination inside your Audiobookshelf library on the same drive. In the container creation form, under **Volumes**, mount the work folder at **/imports/work** and the destination at **/imports/books**, with write access. Under **Environment variables**, set **LIBRIVOX_WORK_DIRECTORY** to **/imports/work**, **LIBRIVOX_TARGET_DIRECTORY** to **/imports/books**, and **LIBRIVOX_ABS_TARGET_DIRECTORY** to the destination as Audiobookshelf sees it (for example **/audiobooks/AudioStream**). Use the same persistent **/app/data** volume if replacing a container. These Docker settings are only needed for this source. For Spokarr, open **Sources → Spokarr**, enter its server address and service credentials, then click **Save Spokarr connection**.
 
+## Connect optional local speech and Ollama
+
+If you see **Passage sync** in the owner dashboard, you can set up local services for a future reader handoff. Both connections are optional. [Connect local speech recognition and Ollama](https://github.com/arah91-bit/audiostream/wiki/Connect-local-speech-and-Ollama).
+
 ## Set up with an AI assistant using text instead
 
 Use a trusted assistant that can access your Docker host. Give it the container name, listener address, Audiobookshelf address, and library name. Put the API key in a private file on that host or use a secret manager the assistant can access. Keep the actual key out of chat. Copy this prompt and replace the bracketed parts.
