@@ -1,6 +1,6 @@
 # Read and listen to the same book
 
-Open an EPUB or PDF in AudioStream on the web, Android or iPhone. You need an internet or local network connection to your AudioStream server. An offline audiobook download does not include the ebook.
+Open an EPUB or PDF in AudioStream on the web, [Android 0.1.4](https://github.com/arah91-bit/audiostream/releases/tag/android-v0.1.4) or [iPhone 0.1.1](https://github.com/arah91-bit/audiostream/releases/tag/ios-v0.1.1). You need an internet or local network connection to your AudioStream server. An offline audiobook download does not include the ebook.
 
 ## Get a book
 

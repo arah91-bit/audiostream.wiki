@@ -32,7 +32,13 @@ Merge the credentials into `secrets.json`, preserving the generated session secr
 
 To find `absLibraryId`, use the chosen library's `id` from Audiobookshelf's authenticated [list libraries endpoint](https://api.audiobookshelf.org/#get-all-libraries). Replace credentials together with their associated backend settings when moving a service. AudioStream validates edits and retains the last working settings when a candidate fails. Replacing the session secret takes effect after restart and requires listeners to sign in again.
 
-To recover the owner dashboard, run the [one-time code command](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start#set-up-with-clicks) again. Redeeming the new code replaces previous owner access. For scripted access and legacy environment migration, see the [versioned operator reference](https://github.com/arah91-bit/audiostream/blob/v0.1.1/README.md#manage-the-installation-from-files).
+To regain access to the owner dashboard, run this command from your AudioStream Compose project.
+
+```sh
+docker compose exec audiostream node server/dist/owner-cli.js code
+```
+
+Open `/setup` on your server and enter the private code within ten minutes. Redeeming it replaces previous owner access. For scripted access and legacy environment migration, see the [versioned operator reference](https://github.com/arah91-bit/audiostream/blob/v0.1.1/README.md#manage-the-installation-from-files).
 
 ## Back up and restore
 
