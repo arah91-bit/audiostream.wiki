@@ -2,7 +2,7 @@
 
 You can set up and test the two optional services from the AudioStream owner dashboard. Start by playing one audiobook in your normal installation. If you’re setting up for the first time, follow the [Docker quick start](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start).
 
-Use this guide with an AudioStream build that shows **Passage sync** at **/setup**. On builds with web passage syncing, the dashboard saves the sync mode for paired EPUBs. Reading, Speed Read, and listening share the latest place. A release with the older setup screen can still play audiobooks and read separately.
+Use this guide with an AudioStream build that shows **Passage sync** at **/setup**. The dashboard saves the sync mode for paired EPUBs in the [web and mobile readers](https://github.com/arah91-bit/audiostream/wiki/Read-and-listen). Reading, Speed Read, and listening share the latest place. A release with the older setup screen can still play audiobooks and read separately.
 
 ## Decide what to connect
 
@@ -15,7 +15,7 @@ Use this guide with an AudioStream build that shows **Passage sync** at **/setup
 
 The dashboard checks model and service information. During Fine sync, AudioStream sends short audio clips to the speech server and sends short text candidates to Ollama when it needs help choosing. Keep those services on your own network.
 
-If Fine sync can’t refine a match, it can use its saved passage map or an approximate position. A scanned PDF has a saved page. Matching it by passage would require readable text.
+If Fine sync can’t refine a match, it can use a saved passage map or estimate a position for a whole book. In a partially matched recording, the reader skips audio jumps outside verified intervals. PDFs keep a local page number without passage sync.
 
 ## Start the local services
 

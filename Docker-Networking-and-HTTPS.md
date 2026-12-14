@@ -1,6 +1,6 @@
 # Docker networking and HTTPS
 
-AudioStream uses **backend URLs** to reach Audiobookshelf and Spokarr from its container. It uses the **listener URL** for the address you share with phones and browsers. Set both in the [owner dashboard](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start#install-and-play-your-first-book).
+AudioStream uses **backend URLs** to reach Audiobookshelf and Spokarr from its container. It uses the **listener URL** for the address you share with phones and browsers. Set both in the [owner dashboard](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start#set-up-with-clicks).
 
 ## Use existing backends on your LAN
 

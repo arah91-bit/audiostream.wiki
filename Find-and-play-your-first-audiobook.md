@@ -30,3 +30,7 @@ Start by testing playback with one Audiobookshelf title. Then enable the sources
 - [Import multipart recordings through Spokarr](https://github.com/arah91-bit/audiostream/blob/v0.2.0/docs/self-hosting/operations.md#enable-multipart-spokarr-imports)
 - [Use personal torrents with qBittorrent](https://github.com/arah91-bit/audiostream/blob/v0.2.0/docs/self-hosting/operations.md#acquire-personal-torrents-with-qbittorrent) or [NZBs with SABnzbd](https://github.com/arah91-bit/audiostream/blob/v0.2.0/docs/self-hosting/operations.md#enable-personal-nzb-acquisition)
 - [Use a TorBox account](https://github.com/arah91-bit/audiostream/blob/v0.2.0/docs/self-hosting/operations.md#enable-torbox-account-acquisition) or [set up a separate public Prowlarr lookup](https://github.com/arah91-bit/audiostream/blob/v0.2.0/docs/self-hosting/operations.md#enable-public-prowlarr-acquisition-through-torbox)
+
+## Read a companion ebook
+
+Choose **Import & Read** from book details. Open **Settings → Saved → Ebooks** to return later. [Read and listen to the same book](https://github.com/arah91-bit/audiostream/wiki/Read-and-listen) for the steps to switch between a paired EPUB and its audiobook.

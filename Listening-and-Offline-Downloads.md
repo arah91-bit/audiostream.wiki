@@ -20,3 +20,7 @@ Open the owner's listener link and sign in with your Audiobookshelf account.
 The published Docker release provides the web player. For public installable releases, check [GitHub Releases](https://github.com/arah91-bit/audiostream/releases).
 
 [Source guide](https://github.com/arah91-bit/audiostream/blob/main/docs/self-hosting/listening.md)
+
+## Read a companion ebook
+
+Choose **Import & Read** from book details. Open **Settings → Saved → Ebooks** to return later. [Read and listen to the same book](https://github.com/arah91-bit/audiostream/wiki/Read-and-listen) for the steps to switch between a paired EPUB and its audiobook.

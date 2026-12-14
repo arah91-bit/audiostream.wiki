@@ -1,5 +1,6 @@
 - [Home](https://github.com/arah91-bit/audiostream/wiki)
 - [Find and play your first audiobook](https://github.com/arah91-bit/audiostream/wiki/Find-and-play-your-first-audiobook)
+- [Read and listen to the same book](https://github.com/arah91-bit/audiostream/wiki/Read-and-listen)
 - [Set up with clicks or an AI assistant](https://github.com/arah91-bit/audiostream/wiki/Docker-Quick-Start)
 - [Docker networking and HTTPS](https://github.com/arah91-bit/audiostream/wiki/Docker-Networking-and-HTTPS)
 - [Connect local speech recognition and Ollama](https://github.com/arah91-bit/audiostream/wiki/Connect-local-speech-and-Ollama)
